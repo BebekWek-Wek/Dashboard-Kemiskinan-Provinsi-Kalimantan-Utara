@@ -1,0 +1,8 @@
+{
+ "luas_km2": {"nilai": 75467.70, "ket": "UU pembentukan / rujukan umum", "sumber": "id.wikipedia.org/wiki/Provinsi_Kalimantan_Utara"},
+ "penduduk": {"nilai": 794807, "ket": "Semester I 2026", "sumber": "id.m.wikipedia.org/wiki/Kalimantan_Utara"},
+ "kecamatan": 55, "desa_kelurahan": 482,
+ "ipm": {"nilai": 74.04, "ket": "2025, kategori tinggi", "sumber": "BPS, Human Development Index by Province 2025"},
+ "tumbuh": {"nilai": 4.56, "ket": "Sepanjang 2025", "sumber": "BPS Kaltara, dikutip niaga.asia"},
+ "tpt": {"nilai": 3.85, "ket": "Agustus 2025", "sumber": "BPS Kaltara, tabel TPT menurut kabupaten/kota"}
+}

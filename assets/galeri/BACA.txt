@@ -1,0 +1,1 @@
+Taruh foto .jpg/.png di folder ini. Nama berkas menjadi keterangan foto.

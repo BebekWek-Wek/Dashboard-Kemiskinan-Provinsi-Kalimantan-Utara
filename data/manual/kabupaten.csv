@@ -1,0 +1,86 @@
+indikator,level,wilayah,kategori,tahun,periode,nilai,satuan,sumber
+p0,kab,Malinau,,2022,Maret,6.64,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Bulungan,,2022,Maret,9.32,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Tana Tidung,,2022,Maret,4.45,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Nunukan,,2022,Maret,6.13,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Tarakan,,2022,Maret,6.3,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Malinau,,2023,Maret,6.54,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Bulungan,,2023,Maret,8.99,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Tana Tidung,,2023,Maret,4.62,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Nunukan,,2023,Maret,5.53,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Tarakan,,2023,Maret,6.1,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Malinau,,2024,Maret,6.94,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Bulungan,,2024,Maret,8.76,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Tana Tidung,,2024,Maret,4.47,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Nunukan,,2024,Maret,5.73,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Tarakan,,2024,Maret,5.56,%,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+p0,kab,Malinau,,2025,Maret,5.56,%,BPS Bulungan dan Databoks (mengutip BPS)
+p0,kab,Bulungan,,2025,Maret,7.26,%,BPS Bulungan dan Databoks (mengutip BPS)
+p0,kab,Tana Tidung,,2025,Maret,4.56,%,BPS Bulungan dan Databoks (mengutip BPS)
+p0,kab,Nunukan,,2025,Maret,5.27,%,BPS Bulungan dan Databoks (mengutip BPS)
+p0,kab,Tarakan,,2025,Maret,5.03,%,BPS Bulungan dan Databoks (mengutip BPS)
+jpm,kab,Bulungan,,2022,Maret,12.06,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Tarakan,,2022,Maret,16.75,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Malinau,,2023,Maret,5.95,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Bulungan,,2023,Maret,12.02,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Nunukan,,2023,Maret,11.88,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Tarakan,,2023,Maret,16.49,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Malinau,,2024,Maret,6.45,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Bulungan,,2024,Maret,11.95,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Tana Tidung,,2024,Maret,1.5,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Nunukan,,2024,Maret,12.61,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Tarakan,,2024,Maret,15.32,ribu jiwa,"BPS, dikutip media daerah (Niaga.Asia, Tempo, Journal Telegraf, Benuanta)"
+jpm,kab,Malinau,,2025,Maret,5.24,ribu jiwa,"BPS, tabel 619"
+jpm,kab,Bulungan,,2025,Maret,9.92,ribu jiwa,"BPS, tabel 619"
+jpm,kab,Tana Tidung,,2025,Maret,1.59,ribu jiwa,"BPS, tabel 619"
+jpm,kab,Nunukan,,2025,Maret,11.81,ribu jiwa,"BPS, tabel 619"
+jpm,kab,Tarakan,,2025,Maret,14.01,ribu jiwa,"BPS, tabel 619"
+tpt,kab,Malinau,,2022,Agustus,3.3,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Bulungan,,2022,Agustus,5.03,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tana Tidung,,2022,Agustus,3.33,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Nunukan,,2022,Agustus,2.74,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tarakan,,2022,Agustus,5.76,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Malinau,,2023,Agustus,3.19,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Bulungan,,2023,Agustus,4.54,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tana Tidung,,2023,Agustus,3.24,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Nunukan,,2023,Agustus,2.69,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tarakan,,2023,Agustus,5.25,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Malinau,,2024,Agustus,3.1,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Bulungan,,2024,Agustus,4.33,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tana Tidung,,2024,Agustus,3.67,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Nunukan,,2024,Agustus,2.71,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tarakan,,2024,Agustus,5.11,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Malinau,,2025,Agustus,3.42,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Bulungan,,2025,Agustus,4.14,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tana Tidung,,2025,Agustus,3.68,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Nunukan,,2025,Agustus,2.61,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+tpt,kab,Tarakan,,2025,Agustus,5.06,%,"BPS Sakernas Agustus (tabel BPS, dikutip media/publikasi daerah)"
+upah,kab,Malinau,,2024,Tahunan,3607100,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Nunukan,,2024,Tahunan,3429960,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Tarakan,,2024,Tahunan,4188174,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Malinau,,2025,Tahunan,3841561,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Tana Tidung,,2025,Tahunan,3824598,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Nunukan,,2025,Tahunan,3652907,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Tarakan,,2025,Tahunan,4460405,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Malinau,,2026,Tahunan,4040073,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Bulungan,,2026,Tahunan,3900396,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Tana Tidung,,2026,Tahunan,3870800,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Nunukan,,2026,Tahunan,3845251,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+upah,kab,Tarakan,,2026,Tahunan,4742169,Rp/bulan,Media mengutip SK Gubernur Kaltara; perlu dicocokkan dengan SK
+kerja,kab,Malinau,Pertanian,2025,Agustus,21323,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Bulungan,Pertanian,2025,Agustus,26110,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Tana Tidung,Pertanian,2025,Agustus,4522,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Nunukan,Pertanian,2025,Agustus,51986,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Tarakan,Pertanian,2025,Agustus,20062,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Malinau,Industri,2025,Agustus,6389,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Bulungan,Industri,2025,Agustus,18575,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Tana Tidung,Industri,2025,Agustus,1722,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Nunukan,Industri,2025,Agustus,12147,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Tarakan,Industri,2025,Agustus,27902,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Malinau,Jasa,2025,Agustus,21332,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Bulungan,Jasa,2025,Agustus,42484,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Tana Tidung,Jasa,2025,Agustus,8611,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Nunukan,Jasa,2025,Agustus,51532,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+kerja,kab,Tarakan,Jasa,2025,Agustus,65875,jiwa,"BPS Sakernas Agustus 2025, tabel bekerja menurut kabupaten/kota dan lapangan usaha"
+upah,kab,Bulungan,,2024,Tahunan,3480627,Rp/bulan,"Media daerah (Radar Tarakan, Benuanta)"
+upah,kab,Bulungan,,2025,Tahunan,3706868,Rp/bulan,SK Gubernur Kaltara tentang UMK Bulungan 2025 (salinan di Scribd)
